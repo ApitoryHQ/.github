@@ -2,6 +2,8 @@
 
 **GitHub Apps that do the busywork.** Each app keeps one standing issue in your repository — a weekly ledger of the pile nobody has time to count, re-listed until someone decides. Install only, no upload wiring, no dashboard to check. You pick the cadence: weekly, daily, or named weekdays.
 
+🌐 **Website:** [apitory.com](https://apitory.com) · 𝕏 **X:** [x.com/apitoryhq](https://x.com/apitoryhq) · 📸 **Instagram:** [instagram.com/apitoryhq](https://www.instagram.com/apitoryhq) · 🧵 **Threads:** [threads.com/@apitoryhq](https://www.threads.com/@apitoryhq) · 💼 **LinkedIn:** [linkedin.com/company/apitory](https://www.linkedin.com/company/apitory/) · ✉️ **Support:** support@apitory.com
+
 **PathGuard is live on the GitHub Marketplace** (free): [github.com/marketplace/actions/pathguard-by-apitory](https://github.com/marketplace/actions/pathguard-by-apitory) — blocks AI coding agents and bots from quietly rewriting the files meant to constrain them.
 
 Nine more apps are in Marketplace review right now.
